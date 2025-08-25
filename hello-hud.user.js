@@ -4,8 +4,8 @@
 // @version      0.0.1
 // @description  Pops a Hello World HUD on every page to verify build and install.
 // @author       stigy
-// @match        http://*/*
-// @match        https://*/*
+// @match        http://mattdonders.com/*
+// @match        https://mattdonders.com/*
 // @run-at       document-end
 // @grant        none
 // @noframes                           // add when you only want top window (remove if iframes needed)
